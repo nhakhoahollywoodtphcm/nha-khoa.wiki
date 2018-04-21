@@ -1,6 +1,6 @@
 # # 【New 2018】Bệnh lợi trùm răng hay viêm lợi trùm răng là gì
 ## ## Bệnh lợi trùm răng và những điều khó nói ?
-Bạn bị lợi trùm răng số 8, đây là một biến chứng khá thường gặp và nếu không được điều trị và xử lý kịp thời thì sẽ gây nên các bệnh về răng miệng như sâu răng, viêm lợi…
+Bạn bị [lợi trùm răng số 8](https://nhakhoahollywood.vn/benh-loi-trum-rang/), đây là một biến chứng khá thường gặp và nếu không được điều trị và xử lý kịp thời thì sẽ gây nên các bệnh về răng miệng như sâu răng, viêm lợi…
 
 <a href="https://nhakhoahollywood.vn/benh-loi-trum-rang/" target="_blank" rel="noopener"><img class="aligncenter wp-image-5485" src="https://nhakhoahollywood.vn/wp-content/uploads/2018/04/Screenshot_15.jpg" alt="" width="718" height="465" srcset="https://nhakhoahollywood.vn/wp-content/uploads/2018/04/Screenshot_15.jpg 567w, https://nhakhoahollywood.vn/wp-content/uploads/2018/04/Screenshot_15-300x194.jpg 300w" sizes="(max-width: 718px) 100vw, 718px"></a></br>
 
